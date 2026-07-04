@@ -1,7 +1,53 @@
-/*reglas generales*/
+.navbar-custom {
+    background-color: #0076b6 !important;
+}
 
-/*Media Query*/
+.logo-custom {
+    background-color: #00ff00 !important;
+    color: #000000 !important;
+}
 
-/** Reescribir colores */
+.btn-search-custom {
+    background-color: #005f9e !important;
+    border: none !important;
+}
 
-/** Productos */
+.hero-image {
+    height: 350px;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+
+.product-bg-blue {
+    background-color: #0076b6 !important;
+}
+
+.img-cover {
+    object-fit: cover;
+}
+
+.btn-cart-custom {
+    background-color: #00ff00 !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+    border: none !important;
+}
+
+.btn-cart-custom:hover {
+    background-color: #00cc00 !important;
+    color: #000000 !important;
+}
+
+.category-bg {
+    background-color: #e6f2ff !important;
+}
+
+.category-link {
+    color: #0076b6 !important;
+    font-weight: bold;
+}
+
+.footer-custom {
+    background-color: #3d3d3d !important;
+}
